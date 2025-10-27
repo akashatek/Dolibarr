@@ -41,7 +41,7 @@ User & Group > Users > List of users > SuperAdmin password change to `admin01234
 
 Login: `dolapiuser`
 Passwd: `dolapiuser0123456`
-Key for API: `j0UevYDClIn2Pu5R0291KcyGc6yX1wM2`
+Key for API: `6CcRDaBfz14cyJR9U6r3T79C4kKOdov2`
 
 ## Create DolAPI Group & Permissions
 
@@ -59,3 +59,4 @@ Key for API: `j0UevYDClIn2Pu5R0291KcyGc6yX1wM2`
 ## REST API Documentation
 
 ![Swagger](./Assets/Swagger%20REST%20API%20documentation.png)
+
